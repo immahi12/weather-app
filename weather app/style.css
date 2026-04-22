@@ -1,0 +1,93 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 2vw;
+        gap: 1vw;
+        background-color: rgb(0, 0, 95);
+      }
+      .left {
+        height: 80%;
+        width: 50%;
+        background-color: white;
+        border-radius: 40px;
+        padding: 2vw;
+        display: flex;
+        flex-direction: column;
+        gap: 5vh;
+      }
+      .search_city h3 {
+        font-weight: 900;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .search_city input {
+        width: 35vw;
+        height: 4vh;
+      }
+      .search_city button {
+        height: 4vh;
+        width: 6vw;
+        background-color: red;
+        border-radius: 5px;
+        border: none;
+      }
+      .right {
+        height: 80%;
+        width: 50%;
+        background-color: white;
+        border-radius: 40px;
+        padding: 2vw;
+        flex-wrap: wrap;
+        display: flex;
+        flex-direction: column;
+        gap: 3vh;
+      }
+      .right h3 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 900;
+      }
+      .created_city_history{
+        background-color: red;
+        display: inline-block;
+        font-size: 20px;
+        width: fit-content;
+        height: 5vh;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .search_history{
+        display: flex;
+        flex-direction: column;
+        gap: 2vh;
+        flex-wrap: wrap;
+        max-height: 300px;
+        width: 100%;
+      }
+      .weather_card{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 1vh;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 900;
+      }
+      .details{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: grey;
+      }
+      .weather_card_container{
+        display: flex;
+        gap: 2vh;
+        flex-wrap: wrap;
+      }
